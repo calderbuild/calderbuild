@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">End the "Where should we meet?" debate by instantly finding</tspan><tspan dy="1.2em" x="25">a spot that&#8217;s fair, convenient, and loved by</tspan><tspan dy="1.2em" x="25">everyone. An intelligent meeting point recommendation...</tspan>
+      <tspan dy="1.2em" x="25">Fair meeting point AI agent for group commute optimization</tspan><tspan dy="1.2em" x="25">and location recommendation. Pairs geometric center</tspan><tspan dy="1.2em" x="25">calculation with LLM constraint parsing. Built by Calder...</tspan>
     </text>
 
     <g transform="translate(30, 75)">

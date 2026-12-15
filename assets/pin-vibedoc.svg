@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">🚀 Your AI Product Manager &#38; Architect - Transform</tspan><tspan dy="1.2em" x="25">ideas into complete development plans with AI coding</tspan><tspan dy="1.2em" x="25">prompts in 60-180 seconds</tspan>
+      <tspan dy="1.2em" x="25">Open-source AI product manager and PRD generator that turns</tspan><tspan dy="1.2em" x="25">a rough idea into PRDs, architecture diagrams, and coding</tspan><tspan dy="1.2em" x="25">prompts. Built by Calder (Lin Luo, @calderbuild).</tspan>
     </text>
 
     <g transform="translate(30, 75)">

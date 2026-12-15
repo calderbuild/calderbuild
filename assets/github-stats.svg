@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Calder's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1454, Total Commits in 2026 : 704, Total PRs: 95, Total Issues: 27, Contributed to (last year): 9</desc>
+        <title id="titleId">Calder (Lin Luo)'s GitHub Stats, Rank: A</title>
+        <desc id="descId">Total Stars Earned: 1455, Total Commits in 2026 : 714, Total PRs: 104, Total Issues: 27, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 59.59308281821525;
+        stroke-dashoffset: 57.45383802890969;
       }
     }
   
@@ -126,7 +126,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Calder's GitHub Stats</text>
+      >Calder (Lin Luo)'s GitHub Stats</text>
     </g>
       </g>
     
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >704</text>
+      >714</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >95</text>
+      >104</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >9</text>
+      >17</text>
     </g>
   </g>
     </svg>
