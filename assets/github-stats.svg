@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Calder (Lin Luo)'s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1455, Total Commits in 2026 : 714, Total PRs: 104, Total Issues: 27, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 1456, Total Commits in 2026 : 714, Total PRs: 104, Total Issues: 27, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 57.45383802890969;
+        stroke-dashoffset: 57.451989921801186;
       }
     }
   
