@@ -4,7 +4,7 @@ AI Agent & Evaluation Engineer (`@calderbuild`). I build production multi-agent 
 
 中文简介：罗林（Calder / `@calderbuild`），AI Agent 工程与大模型实证评测开发者，主要做多智能体编排、AI Agent 防幻觉确定性安全闸与失效评测，开源项目涵盖多人聚会选址（MeetSpot）、AI 自动生成 PRD（VibeDoc）与多智能体视频流水线（AgentCut）。个人主页与技术文章见 [calderbuild.github.io](https://calderbuild.github.io/)。
 
-[Website](https://calderbuild.github.io/) | [Projects](https://calderbuild.github.io/projects/) | [Empirical Writing](https://calderbuild.github.io/blog/) | [Research](https://calderbuild.github.io/about/#research) | [X (@CalderBuild)](https://x.com/CalderBuild) | [LinkedIn](https://www.linkedin.com/in/lin-luo-2bb268454/) | [Telegram](https://t.me/CalderBuild)
+[Website](https://calderbuild.github.io/) | [Projects](https://calderbuild.github.io/projects/) | [Empirical Writing](https://calderbuild.github.io/blog/) | [Research](https://calderbuild.github.io/about/#research) | [X (@CalderBuild)](https://x.com/CalderBuild) | [LinkedIn](https://www.linkedin.com/in/lin-luo-2bb268454/)
 
 <div align="center">
   <img height="180em" src="./assets/github-stats.svg" alt="Calder (Lin Luo) GitHub stats"/>
@@ -45,4 +45,4 @@ Python (FastAPI), TypeScript / React, SQL (MySQL 8.0), LangGraph, RAG, determini
 
 ## Contact
 
-Website: [https://calderbuild.github.io/](https://calderbuild.github.io/) | Email: johnrobertdestiny@gmail.com | X: [@CalderBuild](https://x.com/CalderBuild) | LinkedIn: [Lin Luo](https://www.linkedin.com/in/lin-luo-2bb268454/) | Telegram: [@CalderBuild](https://t.me/CalderBuild)
+Website: [https://calderbuild.github.io/](https://calderbuild.github.io/) | Email: johnrobertdestiny@gmail.com | X: [@CalderBuild](https://x.com/CalderBuild) | LinkedIn: [Lin Luo](https://www.linkedin.com/in/lin-luo-2bb268454/)
